@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>6E — DIY Case | Jacobus Injury Group</title>
+  <style>
+    :root { --navy:#0D1B2A; --navy-mid:#152535; --gold:#C9922A; --gold-light:#E8B84B; --white:#FFFFFF; --gray:#8A9BA8; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:#060F18; min-height:100vh; display:flex; align-items:center; justify-content:center; padding:40px; }
+    .ad { width:540px; height:540px; background:var(--navy); border:1px solid #1e3a52; border-radius:4px; display:flex; flex-direction:column; position:relative; overflow:hidden; }
+    .top-bar { height:5px; background:linear-gradient(90deg,var(--gold),var(--gold-light)); flex-shrink:0; }
+    .bottom-bar { height:3px; background:linear-gradient(90deg,var(--gold),var(--gold-light)); }
+    .ad-inner { padding:28px 36px; display:flex; flex-direction:column; flex:1; overflow:hidden; align-items:center; text-align:center; }
+    .eyebrow { font-family:'Arial',sans-serif; font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:3px; color:var(--gold); margin-bottom:12px; align-self:stretch; text-align:left; }
+    .headline { font-family:'Georgia',serif; font-size:22px; font-weight:700; color:var(--white); line-height:1.2; margin-bottom:24px; }
+    .big-stat { font-family:'Georgia',serif; font-size:96px; font-weight:700; color:var(--gold-light); line-height:1; text-shadow:0 0 50px rgba(232,184,75,0.35); margin-bottom:2px; }
+    .stat-label { font-family:'Arial',sans-serif; font-size:13px; color:var(--gray); line-height:1.5; margin-bottom:22px; max-width:320px; }
+    .stat-label strong { color:var(--white); }
+    .divider { width:60px; height:1px; background:linear-gradient(90deg,transparent,var(--gold),transparent); margin:0 auto 18px; }
+    .body-text { font-family:'Arial',sans-serif; font-size:13px; color:var(--gray); line-height:1.5; margin-bottom:22px; max-width:340px; }
+    .cta-btn { background:linear-gradient(90deg,var(--gold),var(--gold-light)); color:var(--navy); font-family:'Arial',sans-serif; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1.5px; padding:12px 22px; border-radius:3px; margin-bottom:14px; }
+    .logo-row { display:flex; align-items:center; gap:8px; margin-top:auto; align-self:flex-start; }
+    .logo-mark { width:26px; height:26px; background:var(--gold); border-radius:3px; display:flex; align-items:center; justify-content:center; font-family:'Georgia',serif; font-size:12px; font-weight:900; color:var(--navy); }
+    .logo-text { font-family:'Arial',sans-serif; font-size:10px; color:var(--gray); line-height:1.3; }
+    .logo-text strong { color:var(--white); font-size:11px; display:block; }
+    .glow { position:absolute; top:100px; left:50%; transform:translateX(-50%); width:260px; height:260px; background:radial-gradient(circle,rgba(201,146,42,0.12) 0%,transparent 70%); pointer-events:none; }
+  </style>
+</head>
+<body>
+  <div class="ad">
+    <div class="top-bar"></div>
+    <div class="glow"></div>
+    <div class="ad-inner">
+      <div class="eyebrow">The Numbers Don't Lie</div>
+      <div class="headline">Handling Your Own<br>Accident Case?</div>
+
+      <div class="big-stat">3.5×</div>
+      <div class="stat-label"><strong>more</strong> — that's how much more represented victims typically receive.</div>
+
+      <div class="divider"></div>
+
+      <div class="body-text">Going it alone might feel simpler. It almost always means leaving money behind.</div>
+
+      <div class="cta-btn">Let Us Handle It For You →</div>
+
+      <div class="logo-row">
+        <div class="logo-mark">JF</div>
+        <div class="logo-text">
+          <strong>Jacobus Fielding</strong>
+          Injury Attorneys · Brevard County, FL
+        </div>
+      </div>
+    </div>
+    <div class="bottom-bar"></div>
+  </div>
+</body>
+</html>

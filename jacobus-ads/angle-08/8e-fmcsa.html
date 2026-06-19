@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>8E — FMCSA | Jacobus Injury Group</title>
+  <style>
+    :root { --navy:#0D1B2A; --navy-mid:#152535; --gold:#C9922A; --gold-light:#E8B84B; --white:#FFFFFF; --gray:#8A9BA8; --red-alert:#C0392B; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:#060F18; min-height:100vh; display:flex; align-items:center; justify-content:center; padding:40px; }
+    .ad { width:540px; height:540px; background:var(--navy); border:1px solid #1e3a52; border-radius:4px; display:flex; flex-direction:column; position:relative; overflow:hidden; }
+    .top-bar { height:5px; background:linear-gradient(90deg,var(--gold),var(--gold-light)); flex-shrink:0; }
+    .bottom-bar { height:3px; background:linear-gradient(90deg,var(--gold),var(--gold-light)); }
+    .ad-inner { padding:24px 32px; display:flex; flex-direction:column; flex:1; overflow:hidden; }
+    .eyebrow { font-family:'Arial',sans-serif; font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:3px; color:var(--gold); margin-bottom:10px; }
+    .headline { font-family:'Georgia',serif; font-size:22px; font-weight:700; color:var(--white); line-height:1.25; margin-bottom:18px; }
+    .violations { display:flex; flex-direction:column; gap:10px; margin-bottom:18px; }
+    .viol-item { display:flex; align-items:flex-start; gap:12px; background:var(--navy-mid); border:1px solid #1e3a52; border-left:3px solid rgba(192,57,43,0.7); border-radius:0 4px 4px 0; padding:12px 14px; }
+    .viol-icon { font-size:14px; flex-shrink:0; margin-top:0; }
+    .viol-text { font-family:'Arial',sans-serif; font-size:13px; color:var(--white); line-height:1.35; }
+    .divider { height:1px; background:linear-gradient(90deg,var(--gold),transparent); margin:6px 0 14px; }
+    .body-text { font-family:'Arial',sans-serif; font-size:13.5px; color:var(--gray); line-height:1.5; margin-bottom:16px; }
+    .body-text strong { color:var(--gold-light); }
+    .cta-btn { background:linear-gradient(90deg,var(--gold),var(--gold-light)); color:var(--navy); font-family:'Arial',sans-serif; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1.5px; padding:12px 20px; border-radius:3px; align-self:flex-start; margin-bottom:10px; }
+    .logo-row { display:flex; align-items:center; gap:8px; margin-top:auto; }
+    .logo-mark { width:26px; height:26px; background:var(--gold); border-radius:3px; display:flex; align-items:center; justify-content:center; font-family:'Georgia',serif; font-size:12px; font-weight:900; color:var(--navy); }
+    .logo-text { font-family:'Arial',sans-serif; font-size:10px; color:var(--gray); line-height:1.3; }
+    .logo-text strong { color:var(--white); font-size:11px; display:block; }
+  </style>
+</head>
+<body>
+  <div class="ad">
+    <div class="top-bar"></div>
+    <div class="ad-inner">
+      <div class="eyebrow">Federal Regulations · FMCSA</div>
+      <div class="headline">Was the Truck Driver<br>Breaking Federal Law?</div>
+
+      <div class="violations">
+        <div class="viol-item">
+          <span class="viol-icon">⚠</span>
+          <span class="viol-text">Hours of service violations (fatigued driving)</span>
+        </div>
+        <div class="viol-item">
+          <span class="viol-icon">⚠</span>
+          <span class="viol-text">Failed drug/alcohol testing</span>
+        </div>
+        <div class="viol-item">
+          <span class="viol-icon">⚠</span>
+          <span class="viol-text">Overloaded or improperly secured cargo</span>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="body-text">
+        Violations = liability. <strong>We know how to find them.</strong>
+      </div>
+
+      <div class="cta-btn">Get a Free Case Review →</div>
+
+      <div class="logo-row">
+        <div class="logo-mark">JF</div>
+        <div class="logo-text">
+          <strong>Jacobus Fielding</strong>
+          Injury Attorneys · Brevard County, FL
+        </div>
+      </div>
+    </div>
+    <div class="bottom-bar"></div>
+  </div>
+</body>
+</html>

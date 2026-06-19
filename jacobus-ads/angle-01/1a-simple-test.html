@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>1A — Simple Test | Jacobus Injury Group</title>
+  <style>
+    :root { --navy:#0D1B2A; --navy-mid:#152535; --gold:#C9922A; --gold-light:#E8B84B; --white:#FFFFFF; --gray:#8A9BA8; --green-check:#27AE60; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:#060F18; min-height:100vh; display:flex; align-items:center; justify-content:center; padding:40px; }
+    .ad { width:540px; height:540px; background:var(--navy); border:1px solid #1e3a52; border-radius:4px; display:flex; flex-direction:column; position:relative; overflow:hidden; }
+    .top-bar { height:5px; background:linear-gradient(90deg,var(--gold),var(--gold-light)); flex-shrink:0; }
+    .bottom-bar { height:3px; background:linear-gradient(90deg,var(--gold),var(--gold-light)); }
+    .ad-inner { padding:28px 32px; display:flex; flex-direction:column; flex:1; overflow:hidden; }
+    .eyebrow { font-family:'Arial',sans-serif; font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:3px; color:var(--gold); margin-bottom:14px; }
+    .headline { font-family:'Georgia',serif; font-size:26px; font-weight:700; color:var(--white); line-height:1.2; margin-bottom:20px; }
+    .checklist { display:flex; flex-direction:column; gap:11px; margin-bottom:16px; }
+    .check-item { display:flex; align-items:flex-start; gap:12px; }
+    .check-icon { width:26px; height:26px; border-radius:50%; background:rgba(39,174,96,0.15); border:2px solid var(--green-check); display:flex; align-items:center; justify-content:center; flex-shrink:0; margin-top:1px; }
+    .check-icon svg { width:12px; height:12px; }
+    .check-text { font-family:'Arial',sans-serif; font-size:13.5px; color:var(--white); line-height:1.35; }
+    .divider { height:1px; background:linear-gradient(90deg,var(--gold),transparent); margin:14px 0; }
+    .italic-line { font-family:'Georgia',serif; font-size:13px; color:var(--gold-light); font-style:italic; margin-bottom:16px; }
+    .cta-btn { background:linear-gradient(90deg,var(--gold),var(--gold-light)); color:var(--navy); font-family:'Arial',sans-serif; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1.5px; padding:12px 20px; border-radius:3px; align-self:flex-start; margin-bottom:12px; }
+    .logo-row { display:flex; align-items:center; gap:8px; margin-top:auto; }
+    .logo-mark { width:26px; height:26px; background:var(--gold); border-radius:3px; display:flex; align-items:center; justify-content:center; font-family:'Georgia',serif; font-size:12px; font-weight:900; color:var(--navy); }
+    .logo-text { font-family:'Arial',sans-serif; font-size:10px; color:var(--gray); line-height:1.3; }
+    .logo-text strong { color:var(--white); font-size:11px; display:block; }
+    .corner-accent { position:absolute; top:5px; right:0; width:120px; height:120px; background:linear-gradient(225deg,rgba(201,146,42,0.1) 0%,transparent 70%); pointer-events:none; }
+  </style>
+</head>
+<body>
+  <div class="ad">
+    <div class="top-bar"></div>
+    <div class="corner-accent"></div>
+    <div class="ad-inner">
+      <div class="eyebrow">Quick Qualifier</div>
+      <div class="headline">Are You Owed Money<br>After Your Accident?</div>
+
+      <div class="checklist">
+        <div class="check-item">
+          <div class="check-icon">
+            <svg viewBox="0 0 12 12" fill="none"><path d="M2 6L4.5 8.5L10 3" stroke="#27AE60" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <span class="check-text">You were injured and needed medical care</span>
+        </div>
+        <div class="check-item">
+          <div class="check-icon">
+            <svg viewBox="0 0 12 12" fill="none"><path d="M2 6L4.5 8.5L10 3" stroke="#27AE60" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <span class="check-text">The accident wasn't entirely your fault</span>
+        </div>
+        <div class="check-item">
+          <div class="check-icon">
+            <svg viewBox="0 0 12 12" fill="none"><path d="M2 6L4.5 8.5L10 3" stroke="#27AE60" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <span class="check-text">An insurance company has already contacted you</span>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+      <div class="italic-line">If you answered yes to any of these — call us.</div>
+
+      <div class="cta-btn">Take the Free Case Test →</div>
+
+      <div class="logo-row">
+        <div class="logo-mark">JF</div>
+        <div class="logo-text">
+          <strong>Jacobus Fielding</strong>
+          Injury Attorneys · Brevard County, FL
+        </div>
+      </div>
+    </div>
+    <div class="bottom-bar"></div>
+  </div>
+</body>
+</html>
