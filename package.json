@@ -8,5 +8,8 @@
     "dev:frontend": "npm run dev --prefix frontend",
     "build:frontend": "npm run build --prefix frontend",
     "start:backend": "npm start --prefix backend"
+  },
+  "dependencies": {
+    "puppeteer": "^25.1.0"
   }
 }
