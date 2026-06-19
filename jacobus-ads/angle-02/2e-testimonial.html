@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>2E — Testimonial | Jacobus Injury Group</title>
+  <style>
+    :root {
+      --navy: #0D1B2A;
+      --gold: #C9922A;
+      --gold-light: #E8B84B;
+      --white: #FFFFFF;
+      --gray: #8A9BA8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #060F18;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+    }
+    .ad {
+      width: 540px;
+      height: 540px;
+      background: var(--navy);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .top-stripe { height: 5px; background: linear-gradient(90deg, var(--gold), var(--gold-light)); }
+    .inner {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 36px 44px;
+      text-align: center;
+    }
+
+    /* Stars */
+    .stars {
+      display: flex;
+      gap: 4px;
+      margin-bottom: 20px;
+      justify-content: center;
+    }
+    .star {
+      font-size: 20px;
+    }
+
+    /* Open quote mark */
+    .quote-mark {
+      font-family: 'Georgia', serif;
+      font-size: 80px;
+      color: var(--gold);
+      line-height: 0.5;
+      margin-bottom: 16px;
+      opacity: 0.6;
+    }
+
+    .quote-text {
+      font-family: 'Georgia', serif;
+      font-size: 22px;
+      color: var(--white);
+      line-height: 1.4;
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+
+    .quote-text .highlight {
+      color: var(--gold-light);
+      font-style: normal;
+      font-weight: 700;
+    }
+
+    .attribution {
+      font-family: 'Arial', sans-serif;
+      font-size: 12px;
+      color: var(--gray);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 24px;
+    }
+
+    .verify-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(201,146,42,0.08);
+      border: 1px solid rgba(201,146,42,0.2);
+      border-radius: 20px;
+      padding: 5px 12px;
+      margin-bottom: 28px;
+    }
+    .verify-dot {
+      width: 7px; height: 7px;
+      background: var(--gold);
+      border-radius: 50%;
+    }
+    .verify-text {
+      font-family: 'Arial', sans-serif;
+      font-size: 10px;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+    }
+
+    .cta-text {
+      font-family: 'Georgia', serif;
+      font-size: 14px;
+      color: var(--gray);
+      font-style: italic;
+      margin-bottom: 16px;
+    }
+
+    .cta-btn {
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+      color: var(--navy);
+      font-family: 'Arial', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      padding: 13px 28px;
+      border-radius: 3px;
+      margin-bottom: 20px;
+    }
+
+    .logo-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .logo-mark {
+      width: 24px; height: 24px;
+      background: var(--gold);
+      border-radius: 3px;
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Georgia', serif;
+      font-size: 11px; font-weight: 900;
+      color: var(--navy);
+    }
+    .logo-text {
+      font-family: 'Arial', sans-serif;
+      font-size: 11px;
+      color: var(--gray);
+    }
+    .logo-text strong { color: var(--white); display: block; font-size: 11px; }
+
+    .bottom-stripe { height: 4px; background: linear-gradient(90deg, var(--gold), var(--gold-light)); }
+  </style>
+</head>
+<body>
+  <div class="ad">
+    <div class="top-stripe"></div>
+    <div class="inner">
+      <div class="stars">
+        <span class="star">⭐</span>
+        <span class="star">⭐</span>
+        <span class="star">⭐</span>
+        <span class="star">⭐</span>
+        <span class="star">⭐</span>
+      </div>
+
+      <div class="quote-mark">"</div>
+
+      <div class="quote-text">
+        I almost accepted <span class="highlight">$12,000</span>.<br>
+        Jacobus Fielding got me <span class="highlight">$178,000</span>.
+      </div>
+
+      <div class="attribution">— Brevard County Client, Car Accident</div>
+
+      <div class="verify-badge">
+        <div class="verify-dot"></div>
+        <span class="verify-text">Verified Client Result</span>
+      </div>
+
+      <div class="cta-text">Your case could be worth more too.</div>
+
+      <div class="cta-btn">Get Your Free Case Review →</div>
+
+      <div class="logo-row">
+        <div class="logo-mark">JF</div>
+        <div class="logo-text">
+          <strong>Jacobus Fielding Injury Attorneys</strong>
+          Brevard County, FL · No Fee Unless We Win
+        </div>
+      </div>
+    </div>
+    <div class="bottom-stripe"></div>
+  </div>
+</body>
+</html>

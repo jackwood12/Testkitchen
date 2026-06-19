@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>2C — Before/After Settlement | Jacobus Injury Group</title>
+  <style>
+    :root {
+      --navy: #0D1B2A;
+      --gold: #C9922A;
+      --gold-light: #E8B84B;
+      --white: #FFFFFF;
+      --gray: #8A9BA8;
+      --red: #C0392B;
+      --red-dark: #8B1A1A;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #060F18;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+    }
+
+    .ad {
+      width: 540px;
+      height: 540px;
+      background: var(--navy);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .top-stripe {
+      height: 5px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    }
+
+    .inner {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      padding: 30px 34px;
+    }
+
+    .eyebrow {
+      font-family: 'Arial', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+
+    .headline {
+      font-family: 'Georgia', serif;
+      font-size: 20px;
+      color: var(--white);
+      line-height: 1.3;
+      margin-bottom: 28px;
+    }
+
+    /* Comparison bars */
+    .comparison {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .comp-row {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .comp-label {
+      font-family: 'Arial', sans-serif;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+    .comp-label.bad { color: var(--red); }
+    .comp-label.good { color: var(--gold); }
+
+    .bar-wrap {
+      position: relative;
+      height: 48px;
+      background: rgba(255,255,255,0.04);
+      border-radius: 3px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+    }
+
+    .bar-fill {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      padding-right: 14px;
+      position: relative;
+    }
+
+    .bar-fill.bad {
+      width: 22%;
+      background: linear-gradient(90deg, var(--red-dark), var(--red));
+    }
+    .bar-fill.good {
+      width: 78%;
+      background: linear-gradient(90deg, var(--gold-light), var(--gold), #8A6018);
+    }
+
+    .bar-amount {
+      font-family: 'Georgia', serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--white);
+    }
+
+    .bar-x {
+      position: absolute;
+      right: -1px;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: var(--navy);
+    }
+
+    .insight {
+      font-family: 'Georgia', serif;
+      font-size: 14px;
+      color: var(--gold-light);
+      font-style: italic;
+      margin-bottom: 24px;
+      line-height: 1.5;
+    }
+
+    .cta-btn {
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+      color: var(--navy);
+      font-family: 'Arial', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      padding: 13px 22px;
+      border-radius: 3px;
+      align-self: flex-start;
+      margin-bottom: 20px;
+    }
+
+    .logo-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: auto;
+    }
+    .logo-mark {
+      width: 26px; height: 26px;
+      background: var(--gold);
+      border-radius: 3px;
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Georgia', serif;
+      font-size: 12px; font-weight: 900;
+      color: var(--navy);
+    }
+    .logo-text {
+      font-family: 'Arial', sans-serif;
+      font-size: 11px;
+      color: var(--gray);
+    }
+    .logo-text strong {
+      color: var(--white); display: block; font-size: 12px;
+    }
+
+    .bottom-stripe {
+      height: 4px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    }
+  </style>
+</head>
+<body>
+  <div class="ad">
+    <div class="top-stripe"></div>
+    <div class="inner">
+      <div class="eyebrow">Real Case · Brevard County</div>
+      <div class="headline">Don't Accept the First Offer.<br>It's Never Fair.</div>
+
+      <div class="comparison">
+        <div class="comp-row">
+          <div class="comp-label bad">Insurance Offered</div>
+          <div class="bar-wrap">
+            <div class="bar-fill bad">
+              <span class="bar-amount">$8,500</span>
+              <div class="bar-x"></div>
+            </div>
+          </div>
+        </div>
+        <div class="comp-row">
+          <div class="comp-label good">We Recovered</div>
+          <div class="bar-wrap">
+            <div class="bar-fill good">
+              <span class="bar-amount">$215,000</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="insight">
+        The first offer is always low — that's a test to see if you'll take it.
+      </div>
+
+      <div class="cta-btn">See What Your Case Is Worth →</div>
+
+      <div class="logo-row">
+        <div class="logo-mark">JF</div>
+        <div class="logo-text">
+          <strong>Jacobus Fielding</strong>
+          Injury Attorneys · No Fee Unless We Win
+        </div>
+      </div>
+    </div>
+    <div class="bottom-stripe"></div>
+  </div>
+</body>
+</html>

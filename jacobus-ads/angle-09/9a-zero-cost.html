@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>9A — Zero Cost Promise | Jacobus Injury Group</title>
+  <style>
+    :root {
+      --navy: #0D1B2A;
+      --gold: #C9922A;
+      --gold-light: #E8B84B;
+      --white: #FFFFFF;
+      --gray: #8A9BA8;
+      --green: #27AE60;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #060F18;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+    }
+
+    .ad {
+      width: 540px;
+      height: 540px;
+      background: var(--navy);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Green top bar — trust/money signal */
+    .top-stripe {
+      height: 5px;
+      background: linear-gradient(90deg, var(--green), #1A6A3A, var(--gold));
+    }
+
+    .inner {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 40px;
+      text-align: center;
+    }
+
+    /* Big $0 */
+    .zero-container {
+      position: relative;
+      margin-bottom: 8px;
+    }
+
+    .zero-label {
+      font-family: 'Arial', sans-serif;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      color: var(--gray);
+      margin-bottom: 6px;
+    }
+
+    .zero-amount {
+      font-family: 'Georgia', serif;
+      font-size: 96px;
+      font-weight: 700;
+      color: var(--gold-light);
+      line-height: 1;
+      text-shadow: 0 0 60px rgba(232,184,75,0.2);
+    }
+
+    .zero-sub {
+      font-family: 'Arial', sans-serif;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--green);
+      margin-top: 4px;
+      margin-bottom: 20px;
+    }
+
+    .divider {
+      width: 50px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 0 auto 20px;
+    }
+
+    .three-points {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      width: 100%;
+      margin-bottom: 24px;
+      text-align: left;
+    }
+
+    .point {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .point-icon {
+      width: 22px;
+      height: 22px;
+      background: rgba(39,174,96,0.12);
+      border: 1.5px solid var(--green);
+      border-radius: 50%;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .point-icon svg { width: 11px; height: 11px; }
+
+    .point-text {
+      font-family: 'Arial', sans-serif;
+      font-size: 13px;
+      color: var(--white);
+    }
+
+    .cta-btn {
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+      color: var(--navy);
+      font-family: 'Arial', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      padding: 14px 32px;
+      border-radius: 3px;
+      width: 100%;
+      margin-bottom: 20px;
+    }
+
+    .logo-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .logo-mark {
+      width: 26px; height: 26px;
+      background: var(--gold);
+      border-radius: 3px;
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Georgia', serif;
+      font-size: 12px; font-weight: 900;
+      color: var(--navy);
+    }
+    .logo-text {
+      font-family: 'Arial', sans-serif;
+      font-size: 11px;
+      color: var(--gray);
+    }
+    .logo-text strong { color: var(--white); display: block; font-size: 12px; }
+
+    .bottom-stripe {
+      height: 4px;
+      background: linear-gradient(90deg, var(--green), var(--gold));
+    }
+  </style>
+</head>
+<body>
+  <div class="ad">
+    <div class="top-stripe"></div>
+    <div class="inner">
+
+      <div class="zero-label">Upfront Cost to You</div>
+      <div class="zero-amount">$0</div>
+      <div class="zero-sub">No Fee Unless We Win</div>
+
+      <div class="divider"></div>
+
+      <div class="three-points">
+        <div class="point">
+          <div class="point-icon">
+            <svg viewBox="0 0 11 11" fill="none">
+              <path d="M1.5 5.5L4 8L9.5 3" stroke="#27AE60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <span class="point-text">No upfront fees — ever</span>
+        </div>
+        <div class="point">
+          <div class="point-icon">
+            <svg viewBox="0 0 11 11" fill="none">
+              <path d="M1.5 5.5L4 8L9.5 3" stroke="#27AE60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <span class="point-text">No hourly billing</span>
+        </div>
+        <div class="point">
+          <div class="point-icon">
+            <svg viewBox="0 0 11 11" fill="none">
+              <path d="M1.5 5.5L4 8L9.5 3" stroke="#27AE60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <span class="point-text">We only get paid when you do</span>
+        </div>
+      </div>
+
+      <div class="cta-btn">Start Your Free Consultation →</div>
+
+      <div class="logo-row">
+        <div class="logo-mark">JF</div>
+        <div class="logo-text">
+          <strong>Jacobus Fielding</strong>
+          Injury Attorneys · Brevard County, FL
+        </div>
+      </div>
+    </div>
+    <div class="bottom-stripe"></div>
+  </div>
+</body>
+</html>

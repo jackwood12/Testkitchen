@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>8A — Truck Accident Different | Jacobus Injury Group</title>
+  <style>
+    :root {
+      --navy: #0D1B2A;
+      --gold: #C9922A;
+      --gold-light: #E8B84B;
+      --white: #FFFFFF;
+      --gray: #8A9BA8;
+      --amber: #E67E22;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #060F18;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+    }
+
+    .ad {
+      width: 540px;
+      height: 540px;
+      background: var(--navy);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .top-stripe {
+      height: 5px;
+      background: linear-gradient(90deg, var(--amber), var(--gold), var(--gold-light));
+    }
+
+    .inner {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      padding: 26px 32px;
+    }
+
+    .eyebrow {
+      font-family: 'Arial', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+
+    .headline {
+      font-family: 'Georgia', serif;
+      font-size: 23px;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.25;
+      margin-bottom: 20px;
+    }
+
+    /* Liable parties graphic */
+    .liable-section {
+      margin-bottom: 16px;
+    }
+
+    .liable-title {
+      font-family: 'Arial', sans-serif;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .liable-parties {
+      display: flex;
+      gap: 8px;
+    }
+
+    .party {
+      flex: 1;
+      background: rgba(201,146,42,0.07);
+      border: 1px solid rgba(201,146,42,0.2);
+      border-radius: 4px;
+      padding: 10px 8px;
+      text-align: center;
+    }
+
+    .party-icon {
+      font-size: 18px;
+      margin-bottom: 4px;
+    }
+
+    .party-label {
+      font-family: 'Arial', sans-serif;
+      font-size: 10px;
+      color: var(--white);
+      font-weight: 600;
+    }
+
+    .party-sub {
+      font-family: 'Arial', sans-serif;
+      font-size: 9px;
+      color: var(--gray);
+      margin-top: 2px;
+    }
+
+    .plus-arrow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold);
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .insight {
+      font-family: 'Georgia', serif;
+      font-size: 13px;
+      color: var(--gold-light);
+      font-style: italic;
+      line-height: 1.5;
+      margin-bottom: 16px;
+      padding: 12px 14px;
+      border-left: 3px solid var(--gold);
+      background: rgba(201,146,42,0.04);
+    }
+
+    .stat-row {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .stat {
+      flex: 1;
+      text-align: center;
+    }
+
+    .stat-num {
+      font-family: 'Georgia', serif;
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--gold-light);
+    }
+
+    .stat-label {
+      font-family: 'Arial', sans-serif;
+      font-size: 10px;
+      color: var(--gray);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-top: 2px;
+    }
+
+    .cta-btn {
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+      color: var(--navy);
+      font-family: 'Arial', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      padding: 12px 22px;
+      border-radius: 3px;
+      align-self: flex-start;
+      margin-bottom: 14px;
+    }
+
+    .logo-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: auto;
+    }
+    .logo-mark {
+      width: 26px; height: 26px;
+      background: var(--gold);
+      border-radius: 3px;
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Georgia', serif;
+      font-size: 12px; font-weight: 900;
+      color: var(--navy);
+    }
+    .logo-text {
+      font-family: 'Arial', sans-serif;
+      font-size: 11px;
+      color: var(--gray);
+    }
+    .logo-text strong { color: var(--white); display: block; font-size: 12px; }
+
+    .bottom-stripe {
+      height: 4px;
+      background: linear-gradient(90deg, var(--amber), var(--gold-light));
+    }
+  </style>
+</head>
+<body>
+  <div class="ad">
+    <div class="top-stripe"></div>
+    <div class="inner">
+      <div class="eyebrow">Truck Accident Case</div>
+      <div class="headline">Truck Accidents Are Different.<br>So Is Your Claim.</div>
+
+      <div class="liable-section">
+        <div class="liable-title">Multiple Liable Parties:</div>
+        <div class="liable-parties">
+          <div class="party">
+            <div class="party-icon">🚚</div>
+            <div class="party-label">The Driver</div>
+            <div class="party-sub">Negligence</div>
+          </div>
+          <div class="plus-arrow">+</div>
+          <div class="party">
+            <div class="party-icon">🏢</div>
+            <div class="party-label">The Company</div>
+            <div class="party-sub">Corporate liability</div>
+          </div>
+          <div class="plus-arrow">+</div>
+          <div class="party">
+            <div class="party-icon">📦</div>
+            <div class="party-label">The Loader</div>
+            <div class="party-sub">Cargo fault</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="insight">
+        Your settlement potential is significantly higher — if you move fast.
+      </div>
+
+      <div class="stat-row">
+        <div class="stat">
+          <div class="stat-num">3–5×</div>
+          <div class="stat-label">Higher avg. settlement</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">72 hrs</div>
+          <div class="stat-label">Critical evidence window</div>
+        </div>
+      </div>
+
+      <div class="cta-btn">Free Truck Accident Review →</div>
+
+      <div class="logo-row">
+        <div class="logo-mark">JF</div>
+        <div class="logo-text">
+          <strong>Jacobus Fielding</strong>
+          Injury Attorneys · No Fee Unless We Win
+        </div>
+      </div>
+    </div>
+    <div class="bottom-stripe"></div>
+  </div>
+</body>
+</html>

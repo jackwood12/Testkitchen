@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>10C — Two Paths (Retargeting) | Jacobus Injury Group</title>
+  <style>
+    :root {
+      --navy: #0D1B2A;
+      --gold: #C9922A;
+      --gold-light: #E8B84B;
+      --white: #FFFFFF;
+      --gray: #8A9BA8;
+      --red: #C0392B;
+      --green: #27AE60;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #060F18;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+    }
+
+    .ad {
+      width: 540px;
+      height: 540px;
+      background: var(--navy);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .top-stripe {
+      height: 5px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    }
+
+    .inner {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      padding: 28px 32px;
+    }
+
+    .eyebrow {
+      font-family: 'Arial', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+
+    .headline {
+      font-family: 'Georgia', serif;
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.2;
+      margin-bottom: 22px;
+    }
+
+    /* Two path cards */
+    .paths {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .path-card {
+      border-radius: 4px;
+      padding: 16px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .path-card.path-a {
+      background: rgba(192,57,43,0.06);
+      border: 1px solid rgba(192,57,43,0.2);
+    }
+
+    .path-card.path-b {
+      background: rgba(39,174,96,0.06);
+      border: 1px solid rgba(39,174,96,0.25);
+    }
+
+    .path-label {
+      font-family: 'Arial', sans-serif;
+      font-size: 9px;
+      text-transform: uppercase;
+      letter-spacing: 2.5px;
+      font-weight: 700;
+    }
+    .path-a .path-label { color: var(--red); }
+    .path-b .path-label { color: var(--green); }
+
+    .path-title {
+      font-family: 'Georgia', serif;
+      font-size: 14px;
+      color: var(--white);
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .path-items {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .path-item {
+      font-family: 'Arial', sans-serif;
+      font-size: 11px;
+      line-height: 1.4;
+    }
+    .path-a .path-item { color: #CC8080; }
+    .path-b .path-item { color: #80CC90; }
+
+    .connector {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      font-family: 'Georgia', serif;
+      font-size: 20px;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .cta-line {
+      font-family: 'Georgia', serif;
+      font-size: 14px;
+      color: var(--gold-light);
+      font-style: italic;
+      margin-bottom: 18px;
+      line-height: 1.4;
+      text-align: center;
+    }
+
+    .cta-btn {
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+      color: var(--navy);
+      font-family: 'Arial', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      padding: 13px 28px;
+      border-radius: 3px;
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    .logo-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: auto;
+      justify-content: center;
+    }
+    .logo-mark {
+      width: 24px; height: 24px;
+      background: var(--gold);
+      border-radius: 3px;
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Georgia', serif;
+      font-size: 11px; font-weight: 900;
+      color: var(--navy);
+    }
+    .logo-text {
+      font-family: 'Arial', sans-serif;
+      font-size: 11px;
+      color: var(--gray);
+    }
+    .logo-text strong { color: var(--white); display: block; font-size: 11px; }
+
+    .bottom-stripe {
+      height: 4px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    }
+  </style>
+</head>
+<body>
+  <div class="ad">
+    <div class="top-stripe"></div>
+    <div class="inner">
+      <div class="eyebrow">Two Options. One Decision.</div>
+      <div class="headline">Two Paths.<br>One Choice.</div>
+
+      <div class="paths">
+        <div class="path-card path-a">
+          <div class="path-label">Path A</div>
+          <div class="path-title">Don't call.</div>
+          <div class="path-items">
+            <div class="path-item">Accept what insurance offers</div>
+            <div class="path-item">Wonder what you were owed</div>
+            <div class="path-item">Let the deadline pass</div>
+          </div>
+        </div>
+        <div class="path-card path-b">
+          <div class="path-label">Path B</div>
+          <div class="path-title">Free call.</div>
+          <div class="path-items">
+            <div class="path-item">Know your options today</div>
+            <div class="path-item">Get what you deserve</div>
+            <div class="path-item">No fee unless we win</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cta-line">You already know which path is right.</div>
+
+      <div class="cta-btn">Take Path B — Free Consultation →</div>
+
+      <div class="logo-row">
+        <div class="logo-mark">JF</div>
+        <div class="logo-text">
+          <strong>Jacobus Fielding Injury Attorneys</strong>
+          Brevard County, FL · (321) 953-5400
+        </div>
+      </div>
+    </div>
+    <div class="bottom-stripe"></div>
+  </div>
+</body>
+</html>

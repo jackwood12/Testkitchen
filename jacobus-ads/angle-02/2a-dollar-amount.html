@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>2A — Settlement Amount | Jacobus Injury Group</title>
+  <style>
+    :root {
+      --navy: #0D1B2A;
+      --gold: #C9922A;
+      --gold-light: #E8B84B;
+      --gold-dim: #8A6018;
+      --white: #FFFFFF;
+      --gray: #8A9BA8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #060F18;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+    }
+
+    .ad {
+      width: 540px;
+      height: 540px;
+      background: var(--navy);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Radial glow behind the dollar amount */
+    .glow {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -60%);
+      width: 340px;
+      height: 340px;
+      background: radial-gradient(circle, rgba(201,146,42,0.15) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    /* Top stripe */
+    .top-stripe {
+      height: 6px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light), var(--gold));
+      flex-shrink: 0;
+    }
+
+    .inner {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 36px;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .eyebrow {
+      font-family: 'Arial', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+
+    .case-type {
+      font-family: 'Arial', sans-serif;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--gray);
+      margin-bottom: 20px;
+    }
+
+    /* The big number */
+    .amount {
+      font-family: 'Georgia', serif;
+      font-size: 80px;
+      font-weight: 700;
+      color: var(--gold-light);
+      line-height: 1;
+      margin-bottom: 6px;
+      text-shadow: 0 0 40px rgba(232,184,75,0.3);
+    }
+
+    .recovered-label {
+      font-family: 'Arial', sans-serif;
+      font-size: 13px;
+      color: var(--white);
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      margin-bottom: 28px;
+    }
+
+    .divider-line {
+      width: 60px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 0 auto 24px;
+    }
+
+    .sub-text {
+      font-family: 'Georgia', serif;
+      font-size: 14px;
+      color: var(--gray);
+      font-style: italic;
+      max-width: 320px;
+      line-height: 1.5;
+      margin-bottom: 28px;
+    }
+
+    .cta-btn {
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+      color: var(--navy);
+      font-family: 'Arial', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      padding: 13px 28px;
+      border-radius: 3px;
+      margin-bottom: 28px;
+    }
+
+    /* Bottom logo + legal */
+    .bottom-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 36px 24px;
+      position: relative;
+      z-index: 1;
+    }
+    .logo-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .logo-mark {
+      width: 28px;
+      height: 28px;
+      background: var(--gold);
+      border-radius: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Georgia', serif;
+      font-size: 13px;
+      font-weight: 900;
+      color: var(--navy);
+    }
+    .logo-text {
+      font-family: 'Arial', sans-serif;
+      font-size: 11px;
+      color: var(--gray);
+      line-height: 1.3;
+    }
+    .logo-text strong {
+      color: var(--white);
+      display: block;
+      font-size: 12px;
+    }
+    .disclaimer {
+      font-family: 'Arial', sans-serif;
+      font-size: 9px;
+      color: #4A6070;
+      text-align: right;
+      max-width: 150px;
+    }
+
+    .bottom-stripe {
+      height: 4px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    }
+  </style>
+</head>
+<body>
+  <div class="ad">
+    <div class="top-stripe"></div>
+    <div class="glow"></div>
+
+    <div class="inner">
+      <div class="eyebrow">Case Result</div>
+      <div class="case-type">Car Accident · Brevard County, FL</div>
+      <div class="amount">$425,000</div>
+      <div class="recovered-label">Recovered</div>
+      <div class="divider-line"></div>
+      <div class="sub-text">
+        See what your accident case could actually be worth.
+        Most victims are owed far more than the first offer.
+      </div>
+      <div class="cta-btn">Get a Free Case Valuation →</div>
+    </div>
+
+    <div class="bottom-row">
+      <div class="logo-row">
+        <div class="logo-mark">JF</div>
+        <div class="logo-text">
+          <strong>Jacobus Fielding</strong>
+          Injury Attorneys · (321) 953-5400
+        </div>
+      </div>
+      <div class="disclaimer">
+        Past results do not<br>guarantee future outcomes.<br>No fee unless we win.
+      </div>
+    </div>
+    <div class="bottom-stripe"></div>
+  </div>
+</body>
+</html>
