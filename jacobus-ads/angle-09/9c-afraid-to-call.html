@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>9C — Afraid to Call | Jacobus Injury Group</title>
+  <style>
+    :root { --navy:#0D1B2A; --navy-mid:#152535; --gold:#C9922A; --gold-light:#E8B84B; --white:#FFFFFF; --gray:#8A9BA8; --green-check:#27AE60; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:#060F18; min-height:100vh; display:flex; align-items:center; justify-content:center; padding:40px; }
+    .ad { width:540px; height:540px; background:var(--navy); border:1px solid #1e3a52; border-radius:4px; display:flex; flex-direction:column; position:relative; overflow:hidden; }
+    .top-bar { height:5px; background:linear-gradient(90deg,var(--gold),var(--gold-light)); flex-shrink:0; }
+    .bottom-bar { height:3px; background:linear-gradient(90deg,var(--gold),var(--gold-light)); }
+    .ad-inner { padding:28px 34px; display:flex; flex-direction:column; flex:1; overflow:hidden; }
+    .eyebrow { font-family:'Arial',sans-serif; font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:3px; color:var(--gold); margin-bottom:12px; }
+    .headline { font-family:'Georgia',serif; font-size:28px; font-weight:700; color:var(--white); line-height:1.2; margin-bottom:20px; }
+    .reassure-list { display:flex; flex-direction:column; gap:12px; margin-bottom:18px; }
+    .reassure-item { display:flex; align-items:flex-start; gap:12px; }
+    .check-icon { width:26px; height:26px; border-radius:50%; background:rgba(39,174,96,0.15); border:2px solid var(--green-check); display:flex; align-items:center; justify-content:center; flex-shrink:0; margin-top:1px; }
+    .check-icon svg { width:12px; height:12px; }
+    .reassure-text { font-family:'Arial',sans-serif; font-size:14px; color:var(--white); line-height:1.35; }
+    .reassure-text span { color:var(--gray); font-size:12px; display:block; }
+    .divider { height:1px; background:linear-gradient(90deg,var(--gold),transparent); margin:14px 0; }
+    .italic-line { font-family:'Georgia',serif; font-size:14px; color:var(--gold-light); font-style:italic; margin-bottom:18px; line-height:1.45; }
+    .cta-btn { background:linear-gradient(90deg,var(--gold),var(--gold-light)); color:var(--navy); font-family:'Arial',sans-serif; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1.5px; padding:12px 22px; border-radius:3px; align-self:flex-start; margin-bottom:12px; }
+    .logo-row { display:flex; align-items:center; gap:8px; margin-top:auto; }
+    .logo-mark { width:26px; height:26px; background:var(--gold); border-radius:3px; display:flex; align-items:center; justify-content:center; font-family:'Georgia',serif; font-size:12px; font-weight:900; color:var(--navy); }
+    .logo-text { font-family:'Arial',sans-serif; font-size:10px; color:var(--gray); line-height:1.3; }
+    .logo-text strong { color:var(--white); font-size:11px; display:block; }
+  </style>
+</head>
+<body>
+  <div class="ad">
+    <div class="top-bar"></div>
+    <div class="ad-inner">
+      <div class="eyebrow">No Pressure. No Catch.</div>
+      <div class="headline">Worried About<br>Calling a Lawyer?</div>
+
+      <div class="reassure-list">
+        <div class="reassure-item">
+          <div class="check-icon">
+            <svg viewBox="0 0 12 12" fill="none"><path d="M2 6L4.5 8.5L10 3" stroke="#27AE60" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <span class="reassure-text">It's 100% free — no charge to consult</span>
+        </div>
+        <div class="reassure-item">
+          <div class="check-icon">
+            <svg viewBox="0 0 12 12" fill="none"><path d="M2 6L4.5 8.5L10 3" stroke="#27AE60" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <span class="reassure-text">It's confidential — nothing leaves the call</span>
+        </div>
+        <div class="reassure-item">
+          <div class="check-icon">
+            <svg viewBox="0 0 12 12" fill="none"><path d="M2 6L4.5 8.5L10 3" stroke="#27AE60" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <span class="reassure-text">No obligation — you decide what happens next</span>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="italic-line">One 15-minute call gives you answers you've needed for weeks.</div>
+
+      <div class="cta-btn">Call Now — We're Here →</div>
+
+      <div class="logo-row">
+        <div class="logo-mark">JF</div>
+        <div class="logo-text">
+          <strong>Jacobus Fielding</strong>
+          Injury Attorneys · Brevard County, FL
+        </div>
+      </div>
+    </div>
+    <div class="bottom-bar"></div>
+  </div>
+</body>
+</html>

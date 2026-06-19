@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>9D — Settlement Enough | Jacobus Injury Group</title>
+  <style>
+    :root { --navy:#0D1B2A; --navy-mid:#152535; --gold:#C9922A; --gold-light:#E8B84B; --white:#FFFFFF; --gray:#8A9BA8; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:#060F18; min-height:100vh; display:flex; align-items:center; justify-content:center; padding:40px; }
+    .ad { width:540px; height:540px; background:var(--navy); border:1px solid #1e3a52; border-radius:4px; display:flex; flex-direction:column; position:relative; overflow:hidden; }
+    .top-bar { height:5px; background:linear-gradient(90deg,var(--gold),var(--gold-light)); flex-shrink:0; }
+    .bottom-bar { height:3px; background:linear-gradient(90deg,var(--gold),var(--gold-light)); }
+    .ad-inner { padding:26px 32px; display:flex; flex-direction:column; flex:1; overflow:hidden; }
+    .eyebrow { font-family:'Arial',sans-serif; font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:3px; color:var(--gold); margin-bottom:12px; }
+    .headline { font-family:'Georgia',serif; font-size:28px; font-weight:700; color:var(--white); line-height:1.2; margin-bottom:20px; }
+    .comparison { display:flex; flex-direction:column; gap:10px; margin-bottom:20px; }
+    .comp-row { display:flex; align-items:center; justify-content:space-between; border-radius:4px; padding:14px 18px; }
+    .comp-row.theirs { background:rgba(255,255,255,0.04); border:1px solid #1e3a52; }
+    .comp-row.ours { background:rgba(201,146,42,0.1); border:1px solid rgba(201,146,42,0.35); }
+    .comp-label { font-family:'Arial',sans-serif; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:1.5px; }
+    .comp-row.theirs .comp-label { color:var(--gray); }
+    .comp-row.ours .comp-label { color:var(--gold); }
+    .comp-amount { font-family:'Georgia',serif; font-size:28px; font-weight:700; }
+    .comp-row.theirs .comp-amount { color:var(--gray); }
+    .comp-row.ours .comp-amount { color:var(--gold-light); }
+    .divider { height:1px; background:linear-gradient(90deg,var(--gold),transparent); margin:6px 0 14px; }
+    .body-text { font-family:'Arial',sans-serif; font-size:13px; color:var(--gray); line-height:1.55; margin-bottom:18px; }
+    .body-text strong { color:var(--white); }
+    .cta-btn { background:linear-gradient(90deg,var(--gold),var(--gold-light)); color:var(--navy); font-family:'Arial',sans-serif; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1.5px; padding:12px 20px; border-radius:3px; align-self:flex-start; margin-bottom:10px; }
+    .logo-row { display:flex; align-items:center; justify-content:space-between; margin-top:auto; }
+    .logo-inner { display:flex; align-items:center; gap:8px; }
+    .logo-mark { width:26px; height:26px; background:var(--gold); border-radius:3px; display:flex; align-items:center; justify-content:center; font-family:'Georgia',serif; font-size:12px; font-weight:900; color:var(--navy); }
+    .logo-text { font-family:'Arial',sans-serif; font-size:10px; color:var(--gray); line-height:1.3; }
+    .logo-text strong { color:var(--white); font-size:11px; display:block; }
+    .disclaimer { font-family:'Arial',sans-serif; font-size:8.5px; color:#4A6070; max-width:120px; text-align:right; line-height:1.4; }
+  </style>
+</head>
+<body>
+  <div class="ad">
+    <div class="top-bar"></div>
+    <div class="ad-inner">
+      <div class="eyebrow">Second Opinion</div>
+      <div class="headline">Is the Insurance<br>Offer Enough?</div>
+
+      <div class="comparison">
+        <div class="comp-row theirs">
+          <span class="comp-label">They said:</span>
+          <span class="comp-amount">$12,000</span>
+        </div>
+        <div class="comp-row ours">
+          <span class="comp-label">We found:</span>
+          <span class="comp-amount">$178,000</span>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="body-text">
+        Don't accept any offer without getting a second opinion first. <strong>It's free. It could change everything.</strong>
+      </div>
+
+      <div class="cta-btn">Get a Second Opinion — Free →</div>
+
+      <div class="logo-row">
+        <div class="logo-inner">
+          <div class="logo-mark">JF</div>
+          <div class="logo-text">
+            <strong>Jacobus Fielding</strong>
+            Injury Attorneys · Brevard County, FL
+          </div>
+        </div>
+        <div class="disclaimer">Past results do not guarantee future outcomes.</div>
+      </div>
+    </div>
+    <div class="bottom-bar"></div>
+  </div>
+</body>
+</html>

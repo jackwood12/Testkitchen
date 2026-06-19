@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>9E — Not That Serious | Jacobus Injury Group</title>
+  <style>
+    :root { --navy:#0D1B2A; --navy-mid:#152535; --gold:#C9922A; --gold-light:#E8B84B; --white:#FFFFFF; --gray:#8A9BA8; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:#060F18; min-height:100vh; display:flex; align-items:center; justify-content:center; padding:40px; }
+    .ad { width:540px; height:540px; background:var(--navy); border:1px solid #1e3a52; border-radius:4px; display:flex; flex-direction:column; position:relative; overflow:hidden; }
+    .top-bar { height:5px; background:linear-gradient(90deg,var(--gold),var(--gold-light)); flex-shrink:0; }
+    .bottom-bar { height:3px; background:linear-gradient(90deg,var(--gold),var(--gold-light)); }
+    .ad-inner { padding:26px 34px; display:flex; flex-direction:column; flex:1; overflow:hidden; }
+    .eyebrow { font-family:'Arial',sans-serif; font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:3px; color:var(--gold); margin-bottom:12px; }
+    .headline { font-family:'Georgia',serif; font-size:22px; font-weight:700; color:var(--gray); line-height:1.25; margin-bottom:16px; font-style:italic; }
+    .body-text { font-family:'Arial',sans-serif; font-size:13.5px; color:var(--gray); line-height:1.6; margin-bottom:16px; }
+    .totals { display:flex; flex-direction:column; gap:6px; margin-bottom:16px; }
+    .total-row { display:flex; justify-content:space-between; font-family:'Arial',sans-serif; font-size:13px; border-bottom:1px solid #1e3a52; padding-bottom:6px; }
+    .total-row:last-child { border-bottom:none; padding-bottom:0; }
+    .t-label { color:var(--gray); }
+    .t-value { color:var(--white); font-weight:700; }
+    .total-row.grand { margin-top:4px; }
+    .total-row.grand .t-label { color:var(--gold); font-weight:700; font-size:13px; }
+    .total-row.grand .t-value { color:var(--gold-light); font-size:15px; }
+    .divider { height:1px; background:linear-gradient(90deg,var(--gold),transparent); margin:8px 0 14px; }
+    .pull-quote { font-family:'Georgia',serif; font-size:14px; color:var(--gold-light); font-style:italic; margin-bottom:16px; line-height:1.45; }
+    .cta-btn { background:linear-gradient(90deg,var(--gold),var(--gold-light)); color:var(--navy); font-family:'Arial',sans-serif; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1.5px; padding:11px 20px; border-radius:3px; align-self:flex-start; margin-bottom:10px; }
+    .logo-row { display:flex; align-items:center; gap:8px; margin-top:auto; }
+    .logo-mark { width:26px; height:26px; background:var(--gold); border-radius:3px; display:flex; align-items:center; justify-content:center; font-family:'Georgia',serif; font-size:12px; font-weight:900; color:var(--navy); }
+    .logo-text { font-family:'Arial',sans-serif; font-size:10px; color:var(--gray); line-height:1.3; }
+    .logo-text strong { color:var(--white); font-size:11px; display:block; }
+  </style>
+</head>
+<body>
+  <div class="ad">
+    <div class="top-bar"></div>
+    <div class="ad-inner">
+      <div class="eyebrow">We Hear This Every Day</div>
+      <div class="headline">"My accident wasn't<br>that serious."</div>
+
+      <div class="body-text">Then we review the case.</div>
+
+      <div class="totals">
+        <div class="total-row">
+          <span class="t-label">Medical bills:</span>
+          <span class="t-value">$22,000</span>
+        </div>
+        <div class="total-row">
+          <span class="t-label">Lost wages:</span>
+          <span class="t-value">$8,000</span>
+        </div>
+        <div class="total-row">
+          <span class="t-label">Pain and suffering:</span>
+          <span class="t-value">$40,000</span>
+        </div>
+        <div class="total-row grand">
+          <span class="t-label">Suddenly, it's very serious.</span>
+          <span class="t-value">$70,000+</span>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="pull-quote">Let us decide what your case is worth. That's what we're here for.</div>
+
+      <div class="cta-btn">Let Us Take a Look — Free →</div>
+
+      <div class="logo-row">
+        <div class="logo-mark">JF</div>
+        <div class="logo-text">
+          <strong>Jacobus Fielding</strong>
+          Injury Attorneys · Brevard County, FL
+        </div>
+      </div>
+    </div>
+    <div class="bottom-bar"></div>
+  </div>
+</body>
+</html>
